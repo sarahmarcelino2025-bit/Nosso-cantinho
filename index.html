@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nosso Cantinho</title>
+  <meta name="description" content="Um site divertido e romântico para brincar com seu namorado." />
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="top">
+    <h1>Nosso Cantinho 💕</h1>
+    <p class="subtitle">Surpresas, cartinhas e pequenas brincadeiras para vocês</p>
+  </header>
+
+  <main class="container">
+    <!-- Cartinhas -->
+    <section class="section cards" id="cartinhas">
+      <h2>Cartinhas Surpresa</h2>
+      <p class="muted">Clique nos envelopes para revelar mensagens</p>
+      <div class="envelopes">
+        <button class="envelope" data-msg="Você é meu sorriso favorito.">✉️</button>
+        <button class="envelope" data-msg="Quero mil aventuras com você.">✉️</button>
+        <button class="envelope" data-msg="Obrigada por ser meu porto seguro.">✉️</button>
+        <button class="envelope" data-msg="Te amo mais do que chocolate.">✉️</button>
+        <button class="envelope" data-msg="Hoje à noite: surpresa!">✉️</button>
+      </div>
+    </section>
+
+    <!-- Quiz do casal (romântico) -->
+    <section class="section quiz" id="quiz">
+      <h2>Quiz do Casal</h2>
+      <p class="muted">Responda e descubra quem mais...</p>
+      <div class="quiz-grid">
+        <div class="q">
+          <p>Quem dá mais carinho?</p>
+          <div class="choices">
+            <button class="choice">Eu</button>
+            <button class="choice">Ele</button>
+          </div>
+        </div>
+        <div class="q">
+          <p>Quem cozinha melhor?</p>
+          <div class="choices">
+            <button class="choice">Eu</button>
+            <button class="choice">Ele</button>
+          </div>
+        </div>
+        <div class="q">
+          <p>Quem demora mais pra responder?</p>
+          <div class="choices">
+            <button class="choice">Eu</button>
+            <button class="choice">Ele</button>
+          </div>
+        </div>
+      </div>
+      <div class="quiz-result" aria-live="polite"></div>
+    </section>
+
+    <!-- Botão travesso -->
+    <section class="section shy" id="brincadeira">
+      <h2>Botão Travesso</h2>
+      <p class="muted">Tente clicar — ele pode fugir (ou revelar um recado romântico).</p>
+      <div class="shy-wrap">
+        <button id="shyBtn">Tente me clicar</button>
+      </div>
+      <p class="small">Quando conseguir, uma surpresa aparece ✨</p>
+    </section>
+
+    <!-- Memórias -->
+    <section class="section memories" id="memorias">
+      <h2>Memórias</h2>
+      <p class="muted">Adicione fotos ou use as placeholders por enquanto.</p>
+      <div class="photos">
+        <figure><img src="assets/photo1.svg" alt="Foto 1"><figcaption>Nosso primeiro passeio</figcaption></figure>
+        <figure><img src="assets/photo2.svg" alt="Foto 2"><figcaption>Um dia perfeito</figcaption></figure>
+        <figure><img src="assets/photo3.svg" alt="Foto 3"><figcaption>Beijo roubado</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- Caixa de recados -->
+    <section class="section notes" id="recados">
+      <h2>Deixe um Recado</h2>
+      <p class="muted">Escreva algo que ele verá em seguida (local apenas — para armazenamento real use servidor).</p>
+      <form id="noteForm">
+        <textarea id="noteText" placeholder="Escreva uma mensagem doce..." rows="4"></textarea>
+        <div class="row">
+          <input id="fromName" placeholder="Seu nome (vai aparecer no recado)">
+          <button type="submit" class="btn">Salvar recado</button>
+        </div>
+        <p class="note-saved" aria-live="polite"></p>
+      </form>
+      <div id="notesList"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Feito com carinho 💖 — personalize, troque textos e fotos para ficar a cara de vocês.</p>
+  </footer>
+
+  <div id="confetti" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
